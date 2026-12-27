@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>A page with mistakes in it</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbfaf7; --ink: #1c1b19; --card: #fff; --line: #e4e0d8 }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121315; --ink: #efece6; --card: #1b1d20; --line: #2c2f33 } }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, sans-serif }
+  main { max-width: 980px; margin: 0 auto; padding: 56px 28px 80px }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -.02em }
+  .lead { color: #a9a59c; margin: 0 0 34px; max-width: 46ch }
+  .hero { position: relative; border-radius: 18px; overflow: hidden; padding: 120px 28px 26px; background: linear-gradient(100deg, #17324d, #4d8f94 45%, #ffd58a) }
+  .hero h2 { margin: 0; font-size: 21px; font-weight: 600; color: #fff }
+  .hero p { margin: 6px 0 0; color: #fff; text-align: right }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 16px }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px }
+  .card b { display: block; margin-bottom: 4px }
+  .card small { color: #8a867d }
+  .buy { display: inline-block; margin-top: 14px; padding: 10px 18px; border-radius: 10px; background: #ffc53d; color: #fff; font-weight: 600; text-decoration: none }
+  .ok { background: #17324d }
+  .soft { opacity: .45 }
+  input { width: 100%; margin-top: 14px; padding: 11px 14px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px }
+  input::placeholder { color: #c9c5bb; opacity: 1 }
+</style>
+<main>
+  <h1>Some of this is hard to read.</h1>
+  <p class="lead">This one is the first. It looks elegant on the designer's screen and is gone in the sun.</p>
+  <section class="hero">
+    <h2>White on the dark side is fine.</h2>
+    <p>White on the yellow side is not, in the very same picture.</p>
+  </section>
+  <div class="row">
+    <div class="card"><b>Small print</b><small>Delivery takes three to five days.</small></div>
+    <div class="card"><b>A button</b>The one thing people should press.<br><a class="buy" href="#">Buy it</a> <a class="buy ok" href="#">This one is fine</a></div>
+    <div class="card"><b>A field</b><span class="soft">Half see-through text counts too.</span><input placeholder="Your name"></div>
+  </div>
+</main>
+</html>
